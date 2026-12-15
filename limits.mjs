@@ -1,0 +1,2 @@
+// Process-local beta guard; restart resets counters. No user questions retained.
+export function limiter(max, windowMs, capacity=10000){const buckets=new Map();return (id,now=Date.now())=>{for(const [k,v] of buckets)if(v.until<=now)buckets.delete(k);let v=buckets.get(id);if(!v){if(buckets.size>=capacity)return false;v={count:0,until:now+windowMs};buckets.set(id,v)}if(v.count>=max)return false;v.count++;return true}}

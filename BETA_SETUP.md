@@ -1,0 +1,8 @@
+# Forzaro 5.1 — private beta deployment candidate
+Not production approved. Keep access restricted to testers; use synthetic fitness data.
+1. Create a dedicated Supabase test project; run schema.sql once for a fresh project. Enable email confirmation and configure the exact HTTPS site and redirect URL.
+2. Copy .env.example to .env locally, fill credentials privately, and run `node --env-file=.env server.mjs`. Never commit secrets. Set an explicitly supported OPENAI_MODEL if testing AI. Stripe remains test-only.
+3. For hosted staging, deploy Dockerfile behind an HTTPS reverse proxy with access restrictions. Set HOST=0.0.0.0 and PUBLIC_ORIGIN to the exact HTTPS origin without a trailing slash. Use hosting environment secrets, not a bundled .env. /health provides a basic liveness check.
+4. Test two independent accounts, email confirmation and password reset, autosave, reload on another device, concurrent edits, offline connection errors and backup export. Verify cross-account read/write denial using authenticated credentials. Auto-sync is debounced while open, not offline durable storage. Close-tab warnings are best effort.
+5. Test account deletion with an unbilled disposable user; verify auth record and snapshot removal. Billing-linked users are blocked pending support cleanup. Backups remain outside the service. Do not use real customer data yet.
+6. Before public beta: independent security review, rate limiting per account/IP, verified billing/webhooks, privacy notice and retention policy, dedicated private photo storage, account deletion including billing, browser/mobile accessibility and end-to-end tests, monitoring and incident response. Do not enable real payments.

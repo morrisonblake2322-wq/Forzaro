@@ -1,0 +1,10 @@
+# Forzaro — draft beta privacy notice and terms
+Not legal advice or a final public policy. Operator, contact, jurisdictions, vendor contracts, retention and deletion timelines must be completed and reviewed before launch.
+
+## Privacy notice
+Forzaro is an adult fitness beta. Use synthetic data, not sensitive health information or real transformation photos. Local mode stores account and fitness records in browser storage. Configured cloud mode uses Supabase for authentication and fitness snapshots. The optional AI coach sends questions and selected goal, experience, training frequency and workout count to OpenAI. Barcode lookup sends product identifiers to Open Food Facts. Stripe test checkout handles payment information; Forzaro does not request card information directly. Hosting and service providers may process technical logs. Feedback exports are manual and not transmitted automatically.
+
+Users may export fitness records, remove photos, and delete local or eligible cloud accounts. Billing-linked account deletion requires manual administrator assistance. Export files are unencrypted; provider logs and backups may have separate retention. Do not claim complete erasure until these workflows are verified. Before launch document lawful bases where applicable, actual retention, contact, user rights, international transfers, incident response and applicable health-data obligations.
+
+## Beta terms
+Adults 18+ only. Participation is voluntary. Fitness and nutrition suggestions are educational, not medical care, and results are not guaranteed. Stop activity if concerning symptoms arise and seek appropriate medical care. AI and nutrition data may be inaccurate; verify suggestions and allergens. The beta may be interrupted or lose data; keep backups. Do not submit others’ personal data, abuse the service or attempt unauthorized access. Payments are test-only. Final subscription terms, cancellation, refunds, operator details, governing law and applicable consumer rights require review before launch.

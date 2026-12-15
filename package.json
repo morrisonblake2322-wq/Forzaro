@@ -1,0 +1,25 @@
+{
+  "name": "forzaro-mobile-beta",
+  "version": "5.9.0",
+  "private": true,
+  "scripts": {
+    "prepare:web": "node scripts/prepare-web.mjs",
+    "mobile:android": "npm run prepare:web && cap add android",
+    "mobile:ios": "npm run prepare:web && cap add ios",
+    "mobile:sync": "npm run prepare:web && cap sync",
+    "android:open": "cap open android",
+    "ios:open": "cap open ios",
+    "start": "node server.mjs",
+    "android:debug": "node scripts/android-debug.mjs",
+    "test:smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/ios": "^8.0.0",
+    "@capacitor/local-notifications": "^8.3.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

@@ -1,0 +1,12 @@
+# V5.2 beta gates
+- [x] Add process-local per-account AI request quota (20 per rolling bucket of 24 hours), global quota (200), and POST throttle (60/minute per socket peer).
+- [x] Add privacy controls, manual feedback report export and draft notices.
+- [x] Pause new cloud photo uploads; existing snapshots may still contain photos.
+- [ ] Configure staging secrets, supported model, HTTPS reverse proxy and restricted access.
+- [ ] Replace process-local quotas with atomic durable shared counters; configure trusted proxy-aware rate limiting and upstream spending caps.
+- [ ] Test independent accounts, RLS, cross-device conflicts, password resets, account deletion and expired sessions.
+- [ ] Implement private photo bucket with owner-only policies, file validation, migration and deletion cleanup before enabling cloud uploads.
+- [ ] Implement billing-linked deletion and signed payment webhooks; verify cancellation and entitlements.
+- [ ] Review CSP (inline handlers currently prevent strict CSP), dependency integrity, local storage, XSS, CSRF, backups and incident response.
+- [ ] Review privacy and terms with qualified counsel; confirm operator/contact/retention and applicable obligations.
+- [ ] Verify mobile/browser accessibility and end-to-end flows; use synthetic data only until approved.
